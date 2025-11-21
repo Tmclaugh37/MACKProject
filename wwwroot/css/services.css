@@ -1,0 +1,30 @@
+
+
+.left-servicefade {
+    position: relative;
+}
+
+    .left-servicefade::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: -30px; /* Extend 30px outside the left side of the main div */
+        width: 30px; /* Width of the gradient fade */
+        background: linear-gradient(to right, rgba(0, 0, 255, 0.5), transparent);
+    }
+
+.methodimage {
+    width: auto;
+    height: 100%;
+}
+#main-icon3{
+    height:90px;
+    width:auto;
+    margin-top:20px;
+}
+@media (max-width: 990px) {
+    #wef9weif {
+        width: 100px;
+    }
+}

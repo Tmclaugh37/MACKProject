@@ -1,0 +1,783 @@
+.card {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    /*box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 500px; /* Adjust the width to your desired size */
+    min-height: 400px; /* Adjust the height to your desired size */
+    max-width: 500px; /* Adjust the width to your desired size */
+    max-height: 400px; /* Adjust the height to your desired size */
+    margin: 0 auto;
+    opacity: 0;
+    overflow: hidden; /* Prevent scrollbars */
+    position: relative; /* Add this line */
+    /*box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  2px for horizontal and vertical offsets, 5px for blur, and 2px for spread */
+    transition: box-shadow 0.3s;
+}
+    .card:hover {
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1) #3498db; /* Use your preferred light blue color code */
+    }
+.info-card-footer {
+    font-family: Arial, sans-serif;
+    position: absolute;
+    bottom: 15px;
+    right: 25px;
+    /*background-color: #f0f0f0;*/
+    /*box-shadow: 0 4px 8px grey;*/
+    padding: 7px;
+    color: #c7c7c7;
+    font-size: 14px;
+    /*z-index: -1;*/
+    opacity: 0;
+}
+
+.card-content {
+    padding: 7px;
+    opacity: 0;
+    overflow: hidden; /* Prevent scrollbars */
+    top: 0;
+    position: absolute;
+    min-height: inherit;
+    transition: opacity 0.5s ease;
+}
+
+
+
+.card-center {
+    display: flex;
+    justify-content: center; /* Center contents horizontally */
+    align-items: center; /* Center contents vertically */
+    width: 490px; /* Adjust the width as needed */
+    min-height: inherit; /* Adjust the height as needed */
+}
+
+.card-center-content {
+    text-align: center; /* Center text horizontally */
+}
+
+.action-title {
+    font-weight: 400;
+    font-family: "Source Sans Pro",;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.service-title {
+    font-weight: 500;
+    font-family: "Source Sans Pro",;
+    font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.card-selection {
+    border-radius: 10px;
+    width: 580px;
+    height: 50px;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+    .card-selection:hover {
+        cursor: pointer;
+        transform: translate(-5px, -5px) scale(1.05);
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    }
+
+.card-selection-content {
+    padding: 15px;
+}
+
+.card-selection-product {
+    position: relative;
+    border-radius: 10px;
+    width: 550px;
+    height: 50px;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+    .card-selection-product:hover {
+        transform: translate(-1px, -1px) scale(1.01);
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+    }
+
+.card-selection-product2 {
+    position: relative;
+    border-radius: 10px;
+    width: 480px;
+    height: 50px;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.search-bar-product {
+    border: 1px solid #ccc; /* Light grey border */
+    border-radius: 5px; /* Rounded edges */
+    padding: 5px; /* Adjust the padding to your preference */
+    transition: box-shadow 0.3s; /* Smooth transition for the box-shadow property */
+} 
+    .search-bar-product:hover {
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Slight drop shadow on hover */
+    }
+
+.basic-text-input {
+    border: 1px solid #ccc; /* Light grey border */
+    border-radius: 5px; /* Rounded edges */
+    padding: 5px; /* Adjust the padding to your preference */
+    transition: box-shadow 0.3s; /* Smooth transition for the box-shadow property */
+    font-family: 'Bahnschrift', Arial, sans-serif;
+}
+
+    .basic-text-input:hover {
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Slight drop shadow on hover */
+    }
+
+.scrollable-list-product {
+    max-height: inherit;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+
+
+.selected-items {
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    max-height: inherit;
+}
+
+    .selected-items .scrollable-list-product {
+        overflow-y: auto;
+        padding-right: 15px;
+        padding-left: 15px;
+        max-height: 300px;
+    }
+
+    .selected-items .card-selection-product {
+        position: relative; /* Add this line to make it a positioning context for the child elements */
+        display: flex; /* Add this line to make the children align horizontally */
+        align-items: center; /* Add this line to vertically center the children */
+        justify-content: space-between;
+        border-radius: 10px;
+        width: 550px;
+        height: 35px;
+        background-color: #fff;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s;
+        margin-bottom: 10px;
+        position: relative;
+    }
+
+        .selected-items .card-selection-product:hover {
+            transform: translate(-1px, -1px) scale(1.01);
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+        }
+
+    .selected-items .card-selection-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 5px;
+        padding-top: 5px;
+    }
+
+.item-details {
+    flex-grow: 1;
+}
+
+.item-tools {
+    position: absolute;
+    right: 0;
+    display: flex;
+    align-items: center;
+}
+
+.selected-items .remove-button {
+    background-color: transparent;
+    border: none;
+    color: #555555;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: color 0.3s;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+    .selected-items .remove-button:hover {
+        cursor: pointer;
+        transform: translate(-1px, -1px) scale(1.01);
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+        color: red;
+    }
+
+.selected-items .quantity-tool {
+    display: flex;
+    align-items: center;
+}
+
+.selected-items .decrease-button,
+.selected-items .increase-button {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    color: #000;
+    padding: 3px 6px;
+    border-radius: 4px;
+    margin-left: 5px;
+}
+
+.selected-items .quantity-input {
+    width: 40px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+
+.container-product {
+    /* height: inherit; 
+    display: flex;
+    flex-direction: column;*/
+    position: relative;
+    top: 0;
+}
+
+.top-section-product {
+    flex: 1; /* Set the top section to take up 50% of the container height */
+    max-height: 700px;
+}
+
+.bottom-section-product {
+    flex: 1; /* Set the bottom section to take up 50% of the container height */
+    margin-top: 75px;
+    max-height: 350px;
+}
+
+.bottom-section-product2 {
+    flex: 1; /* Set the bottom section to take up 50% of the container height */
+
+    max-height: 350px;
+}
+
+
+h1, p {
+    margin: 0;
+}
+
+.add-button {
+    background-color: transparent;
+    border: 1px solid #000;
+    padding: 5px 10px;
+    border-radius: 4px;
+    position: absolute; /* Position the button absolutely */
+    top: 50%; /* Align vertically at 50% of the container */
+    transform: translateY(-50%); /* Adjust the vertical position to center the button */
+    right: 20px; /* Position the button 20px from the right side */
+}
+
+    .add-button:hover {
+        cursor: pointer;
+        transform: translate(-2px, -14px) scale(1.01);
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    }
+
+.bottom-right-element {
+    position: absolute;
+    bottom: 20px;
+    right: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    cursor: pointer;
+    display: none;
+}
+
+.bottom-left-element {
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    cursor: pointer;
+}
+
+.text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #555555;
+    margin-right: 5px;
+    transition: box-shadow 0.3s;
+}
+
+.arrow {
+    font-size: 28px;
+    color: #555555;
+    transition: box-shadow 0.3s;
+    margin-top: -15px;
+    margin-bottom: -10px;
+}
+
+.bottom-right-element:hover,
+.bottom-left-element:hover {
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+.card-description {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 10px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+    transition: margin 0.3s ease-in-out;
+    width: 100%;
+}
+
+.form-group input[type="text"] {
+    display: inline-block;
+    vertical-align: middle;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+.form-group {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.input-container {
+    width: 50%;
+    margin-bottom: 10px;
+}
+
+.checkbox-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+    .checkbox-container input {
+        margin-right: 5px;
+    }
+
+.available-times {
+    height: 150px; /* Set a fixed height for the container */
+    overflow-y: auto;
+}
+
+
+.calander-tool-container {
+    position: relative;
+    width: 500px;
+    z-index: 2;
+    float: left;
+    border-radius: 5px;
+}
+
+
+.appointment-details {
+    position: relative;
+    font-family: Arial, sans-serif;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    float: left;
+}
+.appointment-details2 {
+    
+    border-radius: 5px;
+    position: relative;
+    font-family: Arial, sans-serif;
+    width: 100px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    float: left;
+    margin-left: 10px;
+}
+.appointment-details3 {
+    border-radius: 5px;
+    position: relative;
+    font-family: Arial, sans-serif;
+    width: 180px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    float: left;
+}
+.calendar {
+    position: relative;
+    font-family: Arial, sans-serif;
+    width: 250px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    float: left;
+    margin-left: 10px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0px;
+}
+
+    .calendar-header button {
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+.calendar-month {
+    font-size: 14px;
+    font-weight: bold;
+    
+}
+
+.calendar-weekdays {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.calendar-day {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-size: 11px;
+}
+.calendar-day-2 {
+    width: 25px;
+    height: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+
+.calendar-day.overlay {
+    background-color: #f2f2f2;
+    pointer-events: none;
+}
+
+
+.calendar-day.current-date {
+    font-weight: bold;
+}
+
+    .calendar-day.current-date::before {
+        content: '';
+        position: absolute;
+        width: inherit;
+        height: inherit;
+        background-color: lightblue;
+        opacity: 0.1;
+    }
+
+
+.calendar-time {
+    position: absolute;
+    top: 0;
+    width: 300px;
+    height: 0;
+    background-color: white;
+    transition: right 0.3s ease-in-out;
+    z-index: 1;
+    display: none;
+    display: flex;
+    align-items: center;
+    left: 250px;
+}
+
+    .calendar-time h1 {
+        margin: 4px;
+    }
+
+.calendar-card {
+    position: absolute;
+    width: 230px;
+    padding: 20px;
+    
+    border-radius: 10px;
+}
+
+.appointment-slot-card {
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    width: 60px;
+    margin-bottom: 10px;
+    position: relative;
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s, transform 0.3s;
+    cursor: pointer;
+}
+
+    .appointment-slot-card:hover {
+        /* Apply hover effect */
+        transform: translate(-1px, -1px);
+        box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+
+
+
+
+.parent-element-ordersummary {
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    height: 100vh; /* Adjust the height as needed */
+}
+
+.card-ordersummary {
+    text-align: center;
+    padding: 20px;
+    background-color: #f2f2f2;
+    border-radius: 8px;
+}
+
+    .card-ordersummary h2 {
+        font-size: 24px;
+        margin: 0;
+    }
+
+.checkmark {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+
+.card-orderreview {
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-orderreview {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.info-card-orderreview,
+.time-card-orderreview {
+    width: 40%;
+    display: inline-block;
+    vertical-align: top;
+    padding: 10px;
+    background-color: #f2f2f2;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    text-align: left;
+}
+
+.info-card-content-orderreview,
+.time-card-content-orderreview {
+    padding: 10px;
+}
+
+.order-items-card-orderreview {
+    background-color: white;
+    border-radius: 4px;
+    padding: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.order-items-header-orderreview {
+    background-color: #f2f2f2;
+    padding: 2px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.order-items-content-orderreview ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.order-items-content-orderreview li {
+    margin-bottom: 5px;
+}
+
+.place-order-button {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    box-shadow: 0 0 0 rgba(0, 128, 0, 0.3);
+    transition: all 0.3s ease;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+    .place-order-button:hover {
+        transform: translate(-5px, -5px);
+        box-shadow: -5px -5px 5px rgba(0, 128, 0, 0.3);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.title-card {
+    background-color: #f2f2f2; /* Light grey background */
+    border-radius: 10px; /* Rounded edges */
+    padding: 5px; /* Add padding for better appearance */
+    width: 100%; /* Width extends to parent element */
+    /* Optionally, you can add some box-shadow to make the card pop up */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.title-card-content {
+    /* Optionally, you can set 'min-height' based on your content, so the card height adapts to the inner elements */
+    max-height: 40px; /* Adjust the height based on your content */
+    text-align: left;
+}
+
+    /* Some additional styling for the example */
+    .title-card-content h2 {
+        margin: 0;
+    }
+
+    .title-card-content h1 {
+        color: #3d3d3d;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .title-card-content p {
+        margin: 8px 0;
+    }
+
+
+
+#schedulebtn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #8fbb3d; /* Light green color */
+    color: #ffffff; /* White text color */
+    text-decoration: none;
+    border: none;
+    transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+} 
+    #schedulebtn:hover {
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Drop shadow on hover */
+        transform: translateY(-2px); /* Move up 2px on hover */
+        transform-origin: center; /* Ensure the button expands from the center */
+    }
+
+
+@media (max-width: 600px) {
+    .card {
+        font-family: Arial, sans-serif;
+        background-color: #ffffff;
+        /*box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 360px; /* Adjust the width to your desired size */
+        min-height: 400px; /* Adjust the height to your desired size */
+        max-width: 360px; /* Adjust the width to your desired size */
+        max-height: 450px; /* Adjust the height to your desired size */
+        margin: 0 auto;
+        opacity: 0;
+        overflow: hidden; /* Prevent scrollbars */
+        position: relative; /* Add this line */
+        /*box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  2px for horizontal and vertical offsets, 5px for blur, and 2px for spread */
+        transition: box-shadow 0.3s;
+    }
+    .calander-tool-container {
+        position: relative;
+        width: 320px;
+        z-index: 2;
+        float: left;
+        border-radius: 5px;
+    }
+    .appointment-details2 {
+        border-radius: 5px;
+        position: relative;
+        font-family: Arial, sans-serif;
+        width: 70px;
+        border: 1px solid #ccc;
+        padding: 10px;
+        float: left;
+        margin-left: 10px;
+    }
+
+}

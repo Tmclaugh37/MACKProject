@@ -1,0 +1,26 @@
+
+
+
+#main-icon3 {
+    height: 90px;
+    width: auto;
+    margin-top: 20px;
+}
+.methodimage{
+    height:450px;
+    width:auto;
+}
+
+@media (max-width: 990px) { 
+    #wef9weif {
+        width:100px;
+    }
+    .displayimage2 {
+        width: 80%;
+        height: 80%;
+    }
+        .displayimage2 img {
+            width: 80%;
+            height:80%;
+        }
+}

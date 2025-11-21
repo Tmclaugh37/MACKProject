@@ -1,0 +1,98 @@
+﻿body {
+    font-family: sans-serif;
+}
+
+video {
+    max-width: 100%;
+    width: 320px;
+}
+
+h4 {
+    margin: 1em 0;
+}
+h5 {
+    margin: 1em 0;
+}
+.roomCreate {
+    margin: 2em 0 1em 0;
+}
+.joinButton {
+    width: 100%;
+}
+.borderLine {
+    border-top: 1px dotted;
+    margin: 1em 0;
+}
+.sendFileBtn {
+    display: block;
+    margin-top: 10px;
+}
+.fileTable {
+    border: 1px solid;
+    margin: 1em 0;
+    width: 500px;
+}
+    .fileTable th {
+        background: #e8eaed;
+        border: 1px solid;
+    }
+    .fileTable td {
+        border: 1px dotted;
+    }
+.client-video-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+    /* Adjust the width as needed */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 5px;
+    overflow: hidden;
+    display: inline-block; /* Make the container inline */
+}
+.client-video {
+    height: auto; /* Maintain aspect ratio */
+    width:auto;
+    max-height:150px;
+    border-radius: 5px;
+}
+.inner-shadow {
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.outer-shadow {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.client-video {
+    border-radius: 5px;
+    margin-bottom: -10px;
+}
+.client-video-screenshare {
+    width: 100%; /* Set the width to 100% of the container */
+    height: 0px;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio (9 / 16 * 100%) */
+    position: relative;
+    overflow:hidden;
+}
+    .client-video-screenshare > * {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        margin: auto;
+    }
+button {
+    background-color: #ffffff;
+    color: #333333;
+    border: none;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s, transform 0.3s, opacity 0.3s;
+}
+
+    button:hover {
+        box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+        transform: scale(1.01);
+        opacity: 0.9;
+    }
+#main-icon{
+    height:150px;
+}

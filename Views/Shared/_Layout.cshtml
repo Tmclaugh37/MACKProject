@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link hidden rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<script> 
+    var URLVoice = "https://localhost:44393/Hub";
+</script>
+
+
+
+<body>
+    <div class="container">
+        <main role="main" class="pb-3"> 
+            @RenderBody()
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js" ></script>
+
+    <script src="~/lib/microsoft/signalr-protocol-msgpack/dist/browser/signalr-protocol-msgpack.min.js" ></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+

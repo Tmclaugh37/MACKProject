@@ -1,0 +1,53 @@
+{
+  "profiles": {
+    "YourProject": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "applicationUrl": "http://0.0.0.0:44392;https://0.0.0.0:44393",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "http": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "VaultUri": "https://mackdevvault.vault.azure.net/",
+        "AZURE_USERNAME": "Thomas.McLaughlin@mackdev.co"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "http://localhost:5110"
+    },
+    "https": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "VaultUri": "https://mackdevvault.vault.azure.net/",
+        "AZURE_USERNAME": "Thomas.McLaughlin@mackdev.co"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "https://localhost:44393;http://localhost:44392"
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchUrl": "https://localhost:44393/home/meeting?txtRoomID=tb34",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "nativeDebugging": true
+    }
+  },
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iis": {
+      "applicationUrl": "https://192.168.0.162:44393",
+      "sslPort": 0
+    },
+    "iisExpress": {
+      "applicationUrl": "https://192.168.0.163:44393",
+      "sslPort": 44329
+    }
+  }
+}

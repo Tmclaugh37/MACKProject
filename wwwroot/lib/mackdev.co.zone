@@ -1,0 +1,71 @@
+; Domain: mackdev.co
+; Exported (y-m-d hh:mm:ss): 2023-10-21 13:41:13
+;
+; This file is intended for use for informational and archival
+; purposes ONLY and MUST be edited before use on a production
+; DNS server.
+;
+; In particular, you must update the SOA record with the correct
+; authoritative name server and contact e-mail address information,
+; and add the correct NS records for the name servers which will
+; be authoritative for this domain.
+;
+; For further information, please consult the BIND documentation
+; located on the following website:
+;
+; http://www.isc.org/
+;
+; And RFC 1035:
+;
+; http://www.ietf.org/rfc/rfc1035.txt
+;
+; Please note that we do NOT offer technical support for any use
+; of this zone data, the BIND name server, or any other third-
+; party DNS software.
+;
+; Use at your own risk.
+
+
+$ORIGIN mackdev.co.
+
+; SOA Record
+@	3600	 IN 	SOA	ns09.domaincontrol.com.	dns.jomax.net. (
+					2023102101
+					28800
+					7200
+					604800
+					3600
+					) 
+
+; A Record
+@	600	 IN 	A	15.197.142.173
+@	600	 IN 	A	20.119.16.49
+@	600	 IN 	A	3.33.152.147
+
+; TXT Record
+@	3600	 IN 	TXT	"google-site-verification=Cfz2p_7_6pGS40o5uRWmgQCNI7WFaM45l3wIc-fL9Vc"
+@	3600	 IN 	TXT	"mackdev.azurewebsites.net"
+@	3600	 IN 	TXT	"v=spf1 include:secureserver.net -all"
+@	3600	 IN 	TXT	"v=verifydomain MS=5584036"
+asuid	3600	 IN 	TXT	"4BE0A17A22A8923DA507C84B79517DBF8EDF2790EF0078E260526AA7EE987C8C"
+
+; CNAME Record
+autodiscover	3600	 IN 	CNAME	autodiscover.outlook.com.
+email	3600	 IN 	CNAME	email.secureserver.net.
+lyncdiscover	3600	 IN 	CNAME	webdir.online.lync.com.
+msoid	3600	 IN 	CNAME	clientconfig.microsoftonline-p.net.
+sip	3600	 IN 	CNAME	sipdir.online.lync.com.
+www	3600	 IN 	CNAME	mackdev.azurewebsites.net.
+_domainconnect	3600	 IN 	CNAME	_domainconnect.gd.domaincontrol.com.
+
+; SRV Record
+_sip._tls.@	3600	 IN 	SRV	100	1	443	sipdir.online.lync.com.
+_sipfederationtls._tcp.@	3600	 IN 	SRV	100	1	5061	sipfed.online.lync.com.
+
+; NS Record
+@	3600	 IN 	NS	ns09.domaincontrol.com.
+@	3600	 IN 	NS	ns10.domaincontrol.com.
+
+; MX Record
+@	3600	 IN 	MX	0	mackdev-co.mail.protection.outlook.com.
+

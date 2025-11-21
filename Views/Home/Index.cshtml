@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<img id="ai-video" hidden>
+<div class="chat-card" role="region" aria-label="Chat">
+    <div class="chat-header">Messages</div>
+
+    <div id="messages" class="messages" aria-live="polite" aria-relevant="additions">
+        <div class="msg them">Hi! This is a simple scrollable chat card.</div>
+        <div class="msg me">Nice. I can type below and hit Send.</div>
+    </div>
+
+    <div id="chatForm" class="input-row" autocomplete="off">
+        <input id="chatInput" type="text" placeholder="Type a message…" />
+        <button id="sendBtn">Send</button>
+    </div>
+</div>
+
+
+<button id="loopbackToggle" type="button" style="
+  padding:8px 12px;border-radius:10px;border:1px solid #888;cursor:pointer;">
+    🔁 Loopback: OFF
+</button>
+
+<button id="cameraToggle" type="button">📷 Enable Camera</button>
+<div class="yt-toggle">
+  <label class="yt-toggle__label">
+<input type="checkbox" id="ytIngestPause" checked>
+Pause YouTube ingest while this page is open
+  </label>
+  <small id="ytIngestStatus" class="yt-toggle__hint"></small>
+</div>
+<select id="ingestState">
+    <option>self</option>
+    <option>client</option>
+    <option>youtube</option>
+</select>
+@section Scripts {
+    <script src="~/VoiceProcessor.js" asp-append-version="true"></script>
+}
